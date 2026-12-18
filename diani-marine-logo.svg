@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 447 447" role="img" aria-labelledby="title description">
+  <title id="title">Diani Marine Diving Bases</title>
+  <desc id="description">Three colorful marine forms circle the Diani Marine Diving Bases name.</desc>
+  <rect width="447" height="447" fill="#fff"/>
+  <path fill="#ffdf00" d="M104 185c13-55 49-104 97-126l-19-24c30 2 53 12 70 33 31 4 57 21 73 46 14 22 18 49 11 76l-20-20c-5 18-13 34-26 46-5-27-19-48-42-62-32-20-72-19-106 1-17 10-29 23-39 40l3-25-22 15Z"/>
+  <path fill="#ff6900" d="M128 183c-34 11-59 40-68 75-8 32-2 65 17 89l1-29 24-12c14 20 35 33 61 38 30 6 59-2 84-20-30 6-57-4-72-24-20 8-42 2-57-11-23-20-25-53-8-80l20 9-2-35Z"/>
+  <path fill="#e4002b" d="M315 186c29 21 48 55 50 91 2 31-10 61-32 82l5-30-24-10c-12 21-33 36-58 43-25 7-51 3-76-10 29 1 54-12 67-34 20 5 41-3 54-18 20-23 19-55 2-80l-18 12 2-34Z"/>
+  <text x="223.5" y="229" fill="#07194f" font-family="Arial Narrow, Arial, sans-serif" font-size="55" font-stretch="condensed" font-weight="900" letter-spacing="-2" text-anchor="middle">DIANI</text>
+  <text x="223.5" y="269" fill="#07194f" font-family="Arial Narrow, Arial, sans-serif" font-size="34" font-weight="900" letter-spacing="1" text-anchor="middle">MARINE</text>
+  <text x="223.5" y="292" fill="#07194f" font-family="Arial, sans-serif" font-size="12" font-weight="900" letter-spacing="4" text-anchor="middle">DIVING BASES</text>
+</svg>
